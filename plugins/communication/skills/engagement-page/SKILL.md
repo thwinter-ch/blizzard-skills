@@ -5,7 +5,7 @@ description: Builds an engagement page — one web page for a named outside audi
 
 # Engagement Page — `/engagement-page`
 
-An engagement page is a web page for a named outside audience. It serves one deal, one talk or one moment. This skill builds it the same way every time: the source is in the repo, the page owner decides who can open the page, and every page looks like the others.
+An engagement page is a web page for a named outside audience. It serves one deal, one talk or one moment.
 
 Run it as the workflow in [workflow.md](workflow.md); if you cannot read it, say so and stop.
 
@@ -23,8 +23,7 @@ Run it as the workflow in [workflow.md](workflow.md); if you cannot read it, say
 
 ## Roles
 
-- **The page owner** (the user, or the person who owns the deal) agrees the concept, confirms the landing, approves the text and decides the access.
-- **The builder** (a person or an agent) builds, commits and publishes.
+The **page owner** is the user, or the person who owns the deal. They agree the concept, confirm the landing, approve the text and decide the access.
 
 ## The hard rules
 
@@ -78,8 +77,8 @@ Every page ends with the contact of the page owner and the data protection notic
 - **One house style for all pages.** Write it down once (colours, fonts, logo, footer) in a `base.html` in the repo and copy it for each page. Do not invent a new style per page. Use the customer's colours only when the page owner asks.
 - **No harsh contrast.** No dark block on a light page, no white block on a dark page. Show emphasis with a soft tint, a thin border or the accent colour.
 - **Room.** At least `3rem` between blocks. The footer never sits tight under a coloured block. Names and roles get one line each.
-- **Line breaks.** Headings get `text-wrap: balance`, paragraphs, list items and captions `text-wrap: pretty`. In a short caption, label or button, join the last two or three words with `&nbsp;`. No single word alone on a last line, no label that overlaps a chart.
-- **One column**, a text line at most `60ch`, tables in a wrapper that scrolls sideways on a phone.
+- **Line breaks.** Let the browser wrap the text: no `text-wrap: balance`, no `ch` width on headings, `&nbsp;` only inside a label that must stay on one line. No label overlaps a chart.
+- **One column**, tables in a wrapper that scrolls sideways on a phone.
 - **Not for search engines.** Every page has `<meta name="robots" content="noindex,nofollow">`.
 - A mechanism is a diagram, not a paragraph: inline SVG or a draw.io export.
 

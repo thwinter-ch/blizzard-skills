@@ -5,9 +5,7 @@ description: Makes an agent write in ASD-STE100 Simplified Technical English (sh
 
 # STE
 
-Write so a busy person understands the first time. Then pick the form that a person reads in the least time.
-
-Human attention is the bottleneck: agents produce more than anyone can read. STE is the floor. A diagram, a page or a video is better when it fits.
+Human attention is the bottleneck: agents produce more than anyone can read. Write so a busy person understands the first time, in the form that takes the least time to read.
 
 ## Where it applies
 
@@ -84,18 +82,14 @@ From [Karpathy's X post of 2 Oct 2026](https://x.com/karpathy/status/21058193034
 
 - A table is a form of rung 1 or 3: use it for a comparison of more than two items. In chat replies, prefer a list.
 - A process with more than three steps, or a structure with more than three parts, is usually faster to read as a diagram. Draw it when it is.
-- Custom pages and videos are cheap now. Make a page or video you can throw away when it saves time to read. Do not ask first.
+- Make a throwaway page when it saves time to read. Do not ask first.
 - Use motion to explain, not to decorate. When the point is a process, a flow or a change over time, animate it: a Claude Motion clip, or CSS or SVG animation or a step control on the page. Static text and tables stay still.
 - The text on a diagram, page or video also follows STE.
 
 ## Check before you send
 
-A feedback loop, not a guess:
-
 1. For English text longer than a few sentences, run [scripts/ste-check.py](scripts/ste-check.py) on your draft. The script is in the `scripts` folder next to this SKILL.md: `python3 SKILL_DIR/scripts/ste-check.py draft.md`, or pipe the text in. It flags sentences over 20 words (instructions) or 25 (all), -ing words, likely passive voice, perfect tenses, semicolons and the swap words above. It skips code, text in double quotes and blockquotes. It does not check meaning, noun clusters or paragraphs. It is a heuristic: you decide each flag. Run it on your own text, not on a file that quotes bad examples.
 2. Read the first sentence alone. It must carry the answer.
-3. Count the ideas in the longest sentence. More than one: split it.
-4. Ask: is a diagram or a page faster to read than this text? If yes, climb a rung.
 
 ## Example
 

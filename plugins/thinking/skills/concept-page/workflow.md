@@ -55,7 +55,7 @@ Wait for the answer before the first publish. A later stage of the same page nee
 
 1. Open `index.html` in a browser at 1280 px, at 390 px and at one width between them.
 2. Look at every section. Check that text fits, that diagrams read, and that nothing scrolls sideways.
-3. Look at every line break at all three widths. Fix with the line-break rules in [SKILL.md](SKILL.md).
+3. Check the line breaks against [SKILL.md](SKILL.md).
 4. Check contrast and spacing: no dark block or banner, space around every name and block, clear space above the footer.
 5. Read the closing line: one plain next-step question, and every thing it names is on the page.
 6. On a concept with a landing page, check the navigation.

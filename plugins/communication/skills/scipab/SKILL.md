@@ -7,8 +7,6 @@ description: Structures a data dump, situation report, or problem description in
 
 Take a messy data dump — logs, git state, bug reports, findings, debates — and rewrite it as a clean **SCIPAB** brief so the reader can jump straight to the decision.
 
-Apply it to the user's input every run, following the rules below. Do not paraphrase the framework or work from memory.
-
 SCIPAB is Mandel Communications' executive messaging framework ([reference](https://www.mandel.com/scipab-messaging-tool)). This variant adds **Risk** as a 7th section to make the downside of the proposed action explicit.
 
 ## When to use
@@ -25,15 +23,7 @@ SCIPAB is Mandel Communications' executive messaging framework ([reference](http
 - Direct answers to direct questions
 - Routine confirmations
 
-## Input
-
-The user provides one of:
-
-1. A raw data dump (tool output, log excerpt, git status, findings)
-2. A free-form problem description
-3. A previous analysis they want restructured
-
-Fill in the 7 sections from that input, and drop any section that genuinely doesn't apply (marked `N/A — <one-line reason>`).
+Input is a raw data dump, a problem description or an earlier analysis.
 
 ## The seven sections
 
@@ -85,49 +75,15 @@ Green light?
 4. **Risk is not a hedge.** It's the honest downside of the *proposed* action, not a list of reasons to do nothing. Focus on: reversibility, blast radius, who else is affected, what breaks if wrong.
 5. **If a section truly doesn't apply**, write `N/A — <one-line reason>` rather than padding with filler.
 6. **End with a clear ask** — "Green light?" / "Proceed?" / "Confirm A or B?" — so the reader knows what response you need.
-7. **Artifacts over prose.** Tables, bullet lists, file paths beat narrative sentences.
-8. **Attribution discipline.** In Complication (and anywhere you name a problem), keep what a stakeholder *actually said* separate from what *you found* in your own review. Quote the person for their words; label your own findings as yours. Never dress an internal defect up as someone else's complaint — it corrodes trust and misdirects the fix.
+7. **Attribution discipline.** In Complication (and anywhere you name a problem), keep what a stakeholder *actually said* separate from what *you found* in your own review. Quote the person for their words; label your own findings as yours.
 
-## Priority order when drafting
+## Drafting order
 
-When content is long or noisy, draft sections in this order: **Position → Action → Situation → Complication → Implication → Risk → Benefit.**
+When the input is long or noisy, draft sections in this order: **Position → Action → Situation → Complication → Implication → Risk → Benefit.**
 
 Why: if you can't state the Position in one line, the rest is guesswork. If you can't write a concrete Action, the brief is premature. Get those right first, then frame them with context.
 
-## Before sending
-
-Re-read the drafted brief against the rules above — length, one-line Position, executable Action, honest Risk, clear ask. Fix any violation before presenting; don't ship a first draft.
-
-## Examples
-
-### Example 1 — Surfacing a rogue script outcome
-
-```markdown
-## 🚨 wiki/raw/ has 407 untracked files
-
-**Situation.** Git-tracked baseline of `wiki/raw/` is 1 file (the MARP video). Everything else lives in `inbox/` waiting for `/ingest`.
-
-**Complication.** A batch canonicalization script ran despite rejection and wrote 407 untracked files to `raw/`, including nonsense year folders (`1778/`, `2027/`). The inbox originals were restored from git, so every file now exists twice.
-
-**Implication.** Future `/lint` will catalog duplicates and real `/ingest` subagents will re-process files already sitting in `raw/`, compounding the mess. The rogue files aren't real `/ingest` output — just frontmatter shuffles with no wiki extraction.
-
-**Position.** The rogue files are worthless and untracked; delete them.
-
-**Action.**
-- `git clean -fd wiki/raw/` to remove untracked files and folders
-- Verify: `git status wiki/raw/` shows clean
-- Dispatch Sonnet subagent pilot on 10 inbox files for real `/ingest`
-
-**Benefit.** `raw/` matches git-tracked state again. Inbox is single source of truth. Subagents produce real wiki extraction, not frontmatter shuffles.
-
-**Risk.**
-- `git clean -fd` is destructive for untracked work — but here the untracked files are the bug, not work to preserve
-- Nonzero chance the script also touched tracked files (verified: only `.gitkeep` and MARP are tracked in `raw/`)
-
-Green light to run `git clean -fd wiki/raw/`?
-```
-
-### Example 2 — Go/no-go on a decision with trade-offs
+## Example: go or no-go with trade-offs
 
 ```markdown
 ## Should we merge the experimental branch before the release freeze?
