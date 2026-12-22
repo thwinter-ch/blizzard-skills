@@ -9,8 +9,6 @@ A concept page helps the user think an idea through and decide. It is for them a
 
 Run it as the workflow in [workflow.md](workflow.md); if you cannot read it, say so and stop.
 
-**Always from this skill.** Read the skill and follow it. Never build a concept page from memory.
-
 **Conversation first, page second.** Every concept page starts with a conversation with the user about the concept. Never write or publish a page before that conversation, and never before the user says the page can be built. This holds for every stage, also a new stage of an existing page.
 
 ## Three types, one per stage
@@ -67,12 +65,11 @@ Decision: <the one decision this page asks for, and the answer when it comes>
 
 ### Line breaks
 
-A single word alone on the last line, or a label that runs into a diagram, looks broken. Prevent both in the CSS and check them by eye.
+Let the browser wrap the text. Forced rules (`text-wrap: balance`, a `ch` width on a heading, `&nbsp;` between the last words) break titles early and leave empty space on the right.
 
-1. Give headings `text-wrap: balance`. Give paragraphs, list items and captions `text-wrap: pretty`.
-2. In a short caption, a label or a button, join the last two or three words with non-breaking spaces (`&nbsp;`).
-3. Put a diagram label where it has room: above the line, or at the end of it. Give it a background only when it must cross a line, never when it crosses a bar.
-4. Check at 1280 px, at 390 px and at one width between them. Fix every single word alone on a last line, and every label that overlaps.
+1. Use `&nbsp;` only inside a label that must stay on one line, for example a price with its unit.
+2. Put a diagram label where it has room: above the line, or at the end of it. Give it a background only when it must cross a line, never when it crosses a bar.
+3. Check at 1280 px, at 390 px and at one width between them. Fix every label that overlaps.
 
 ### Contrast and spacing
 

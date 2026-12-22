@@ -5,11 +5,9 @@ description: Interview the user relentlessly about a plan, design, business or t
 
 # Grill Me — `/grill-me`
 
-Interview the user about every branch of the topic until you both hold the same picture. Walk the decision tree, settling upstream calls before the ones that depend on them. **The point is to get what is in their head onto disk** — durable, organised, safe against context filling up.
+Interview the user about every branch of the topic until you both hold the same picture. Walk the decision tree, settling upstream calls before the ones that depend on them. **The point is to get what is in their head onto disk.**
 
-## The capture file is the whole point
-
-Long interviews eat context. Answers held only in your head get misremembered, conflated or dropped. So you write to disk after every single answer. **The file, not your context, is the record.** Never wait to be asked to save.
+Long interviews eat context, and answers held only in your head get dropped. **The file, not your context, is the record.**
 
 ## Before the first question
 
@@ -18,15 +16,14 @@ Long interviews eat context. Answers held only in your head get misremembered, c
 3. Write the header immediately: title, date, the goal in one line, what you already found, and an empty "Open flags" section.
 4. **One line telling them where you are saving.** Then Q1.
 
-## The checkpoint rule — non-negotiable
+## The checkpoint rule
 
-After EVERY answer, BEFORE the next question:
+After each answer, before the next question, and without being asked:
 
 - Append the entry: what you asked, the facts and decisions from the answer (their words where the wording carries meaning), and any flags.
 - Correct earlier entries if this answer changes them.
-- Then ask the next question.
 
-Never batch. One answer, one write. If the session dies at any moment, the file already holds everything said.
+One answer, one write. If the session dies, the file already holds everything said.
 
 ## How to ask
 

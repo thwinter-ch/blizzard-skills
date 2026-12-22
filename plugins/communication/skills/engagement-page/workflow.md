@@ -62,7 +62,7 @@ Stop. Go on after a yes or a correction.
 
 1. Search the page for leftover placeholders. There must be none.
 2. Open `index.html` at 1280 px, at 390 px and at one width between them. No horizontal scroll, no cut text, no overlap.
-3. Look at every line break at all three widths. Fix every single word alone on a last line and every label that overlaps.
+3. Check the line breaks against [SKILL.md](SKILL.md), and fix every label that overlaps.
 4. Turn on reduced motion. All content must be visible.
 5. Click every link and every file. With a landing page, check the navigation: back links, every page listed, next links where the order matters.
 6. Check contrast, spacing and the closing line: no harsh block, no text tight under a block, no reference to anything not on the page.

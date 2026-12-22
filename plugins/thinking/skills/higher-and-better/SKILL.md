@@ -64,10 +64,8 @@ For a chat bot, or any agent without this skill. It carries the same gates. Afte
 
 ## Sources
 
-Built from three articles, October 2026:
+Built from three articles:
 
 - Felix Rieseberg (Anthropic), [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), 13 October 2026. Altitude, depth and range (here: higher, deeper, wider), and never letting a model judge its own work.
 - Anthropic Economics team (Wilmers, Catipon, Massenkoff, McCrory), [How employment is changing at Anthropic](https://www.anthropic.com/research/employment-at-anthropic), 16 October 2026. Human attention is the bottleneck for agent output; hence the small report.
 - Andrej Karpathy, [post on the output ladder](https://x.com/karpathy/status/2105819303471976479), 2 October 2026. STE text, diagram, HTML page, explainer video: the report form (see the `ste` skill).
-
-The hard target, the scope gate, the stop rule and the rungs of the judge ladder are additions of this skill.
